@@ -1,0 +1,4 @@
+CompileFlags:
+  # Tell clangd where to find compile_commands.json
+  CompilationDatabase: build-ninja
+
